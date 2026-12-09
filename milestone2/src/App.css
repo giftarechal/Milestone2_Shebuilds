@@ -1,0 +1,159 @@
+
+*{
+  font-size: 18px;
+}
+
+header, footer{
+    background: linear-gradient(to right, #4A1942, #893168, #C8A2C8);
+    color: #FFF8F0;
+    padding:10px;
+    text-align:center;
+}
+
+header h1{
+    font-family: cursive;
+    font-size: 36px;
+    color: #FFF8F0;
+    text-transform: uppercase;
+    text-shadow: 3px 3px 3px #2D132C;
+    display: inline;
+}
+
+footer{
+    margin-top:10px;
+    color: #FFF8F0;
+}
+
+#main{
+    min-height: 500px;
+    padding: 10px;
+    color: #2D132C;
+}
+
+#main h2{
+    color: #6B2D5C;
+    text-align:center;
+    font-size: 30px;
+}
+
+.middle{
+    width: 250px;
+    margin: 0px auto;
+    color: #2D132C;
+}
+
+header img{
+    height:60px;
+    width:90px;
+    border-radius: 50%;
+    vertical-align: middle;
+}
+
+header div{
+    text-align:right;
+    padding-right: 10px;
+    color: #2D132C;
+}
+
+header div a{
+    color: #4A1942;
+    font-size: 22px;
+}
+
+#gallary{
+    display:flex;
+    gap:10px;
+    flex-wrap: wrap;
+    width: 80%;
+    margin: 0px auto;
+    justify-content: left;
+    background-color: #F3E8FF;
+    padding:10px;
+}
+
+#gallary div{
+    width: 250px;
+    border: 1px solid #893168;
+    text-align:center;
+    padding:10px;
+    box-shadow: 3px 3px 5px #9B7B9B;
+    background-color: #FFF8F0;
+    color: #2D132C;
+}
+
+#gallary div img{
+    height: 60px;
+    width: 90px;
+    transition: all 2s;
+}
+
+#gallary div img:hover{
+    transform: scale(0.5);
+}
+
+.hasoffer{
+    text-decoration: line-through;
+    color: #7A456B;
+}
+
+#gallary div ul li{
+    text-align:left;
+    color: #2D132C;
+}
+
+nav{
+    background-color: #2D132C;
+    padding: 10px;
+}
+
+nav a{
+    color: #FFF8F0;
+    text-decoration: none;
+    padding: 10px;
+    margin:10px;
+    font-size: 22px;
+}
+
+.pdetails img{
+    width: 120px;
+    height: 180px;
+}
+
+.description{
+    text-align: justify;
+    font-size: 18px;
+    color: #2D132C;
+}
+
+.title{
+    text-align: center;
+    color: #6B2D5C;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+table{
+    border-collapse: collapse;
+    margin: 0px auto;
+    color: #2D132C;
+}
+
+thead tr{
+    background-color: #6B2D5C;
+    color: #FFF8F0;
+}
+
+th, td{
+    padding:12px;
+    font-size: 18px;
+}
+
+tbody tr:nth-child(odd){
+    background-color:#F3E8FF;
+    color: #2D132C;
+}
+
+tbody tr:nth-child(even){
+    background-color:#FFF8F0;
+    color: #2D132C;
+}
